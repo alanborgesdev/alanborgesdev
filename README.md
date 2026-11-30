@@ -1,7 +1,7 @@
 # 👋 Alan Borges
-### Desenvolvedor Front-end
+### Desenvolvedor Full Stack
 
-Construindo interfaces web modernas com **React**, **TypeScript** e **Tailwind CSS**
+Construindo interfaces e APIs com **React**, **TypeScript** e **Node.js**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alanborgesdev)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alanborgesdev0@gmail.com)
@@ -11,7 +11,7 @@ Construindo interfaces web modernas com **React**, **TypeScript** e **Tailwind C
 
 ## 👨‍💻 Sobre
 
-Desenvolvedor Front-end com foco em transformar problemas reais em interfaces funcionais, responsivas e bem construídas. Trabalho principalmente com React, TypeScript e Tailwind CSS, aplicando boas práticas de código limpo e componentização.
+Desenvolvedor Full Stack com foco em transformar problemas reais em soluções completas, do front-end ao back-end. No front-end, trabalho com React, TypeScript e Tailwind CSS; no back-end, com Node.js, Express, PostgreSQL e Prisma, aplicando boas práticas de código limpo e componentização.
 
 Antes de migrar para tecnologia, construí uma trajetória de anos resolvendo problemas em outros contextos: gestão de demandas, suporte a usuários e diagnóstico técnico. Hoje aplico essa mesma disciplina e atenção a detalhes no desenvolvimento de software.
 
@@ -28,6 +28,14 @@ Antes de migrar para tecnologia, construí uma trajetória de anos resolvendo pr
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 
+### Back-end e dados
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat&logo=swagger&logoColor=black)
+
 ### Bibliotecas
 ![TanStack Router](https://img.shields.io/badge/TanStack_Router-FF4154?style=flat&logo=reactquery&logoColor=white)
 ![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat&logo=reacthookform&logoColor=white)
@@ -37,11 +45,22 @@ Antes de migrar para tecnologia, construí uma trajetória de anos resolvendo pr
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+
 ---
 
 ## 💼 Projetos em Destaque
 
-### 👟 [SyntaxWear — E-commerce de Calçados](https://syntax-wear-app-rose.vercel.app)
+
+### 🍿 [MovieFlix API — API REST de catálogo de filmes](https://github.com/alanborgesdev/movieflix-api) *(em desenvolvimento)*
+API RESTful de catálogo de filmes com cadastro, listagem, atualização, remoção e filtro por gênero, construída com Node.js, Express e TypeScript. Persistência em PostgreSQL via Prisma ORM, ambiente containerizado com Docker Compose e endpoints documentados com Swagger.
+
+**Stack:** `Node.js` `Express` `TypeScript` `PostgreSQL` `Prisma` `Docker` `Swagger`
+
+🔗 [Repositório](https://github.com/alanborgesdev/movieflix-api)
+
+---
+
+### 👟 [SyntaxWear — E-commerce de Calçados](https://syntax-wear-app-rose.vercel.app) *(em desenvolvimento)*
 Vitrine de e-commerce de calçados com catálogo por categoria, detalhes de produto, carrinho persistido no navegador, consulta de endereço e estimativa de frete por CEP (API ViaCEP) e telas de login e cadastro com validação de formulário.
 
 **Stack:** `React 19` `TypeScript` `Vite` `TanStack Router` `Tailwind CSS` `React Hook Form` `Zod`
@@ -68,18 +87,9 @@ Landing page orientada a conversão, com hierarquia visual, copy focada em produ
 
 ---
 
-### 🎬 [Super Mario Galaxy Landing Page Cinematográfica](https://alanborgesdev.github.io/super-mario-galaxy/)
-Landing page cinematográfica desenvolvida como projeto de estudo, com hero em vídeo, carrossel de trailers e um design system próprio documentado (paleta, tipografia e tokens de animação).
-
-**Stack:** `HTML5` `CSS3` `JavaScript` `Motion Design`
-
-🔗 [Ver demo](https://alanborgesdev.github.io/super-mario-galaxy/) • [Repositório](https://github.com/alanborgesdev/super-mario-galaxy)
-
----
-
 ## 📬 Vamos conversar?
 
-Estou disponível para oportunidades como **Desenvolvedor Front-end**, focado em resolver problemas reais através de código de qualidade.
+Estou disponível para oportunidades como **Desenvolvedor Full Stack**, focado em resolver problemas reais através de código de qualidade.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Contatar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/alanborgesdev)
 [![Gmail](https://img.shields.io/badge/Gmail-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alanborgesdev0@gmail.com)
