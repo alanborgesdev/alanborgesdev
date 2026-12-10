@@ -70,7 +70,7 @@ Vitrine de e-commerce de calçados com catálogo por categoria, detalhes de prod
 ---
 
 ### 🐾 [Pet Shop Dev](https://alanborgesdev-petdev.vercel.app)
-Landing page responsiva para pet shop, desenvolvida com Next.js para otimização de SEO e performance, com animações suaves e abordagem mobile-first.
+Landing page responsiva para pet shop, desenvolvida com Next.js para otimização de SEO e performance, com animações suaves e abordagem mobile-first. Resultado no PageSpeed Insights: 100 em Accessibility e SEO, e Performance 95 no mobile e 100 no desktop.
 
 **Stack:** `Next.js` `React` `Tailwind CSS`
 
