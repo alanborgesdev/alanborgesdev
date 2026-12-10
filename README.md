@@ -51,7 +51,7 @@ Antes de migrar para tecnologia, construí uma trajetória de anos resolvendo pr
 ## 💼 Projetos em Destaque
 
 
-### 🍿 [MovieFlix API — API REST de catálogo de filmes](https://github.com/alanborgesdev/movieflix-api) *(em desenvolvimento)*
+### 🍿 MovieFlix API | API REST de catálogo de filmes
 API RESTful de catálogo de filmes com cadastro, listagem, atualização, remoção e filtro por gênero, construída com Node.js, Express e TypeScript. Persistência em PostgreSQL via Prisma ORM, ambiente containerizado com Docker Compose e endpoints documentados com Swagger.
 
 **Stack:** `Node.js` `Express` `TypeScript` `PostgreSQL` `Prisma` `Docker` `Swagger`
@@ -60,8 +60,8 @@ API RESTful de catálogo de filmes com cadastro, listagem, atualização, remoç
 
 ---
 
-### 👟 [SyntaxWear — E-commerce de Calçados](https://syntax-wear-app-rose.vercel.app) *(em desenvolvimento)*
-Vitrine de e-commerce de calçados com catálogo por categoria, detalhes de produto, carrinho persistido no navegador, consulta de endereço e estimativa de frete por CEP (API ViaCEP) e telas de login e cadastro com validação de formulário.
+### 👟 Syntax Wear | E-commerce de Calçados, em desenvolvimento
+Vitrine de e-commerce de calçados com catálogo por categoria, detalhes de produto, carrinho persistido no navegador, consulta de endereço e estimativa de frete por CEP via ViaCEP e telas de login e cadastro com validação de formulário.
 
 **Stack:** `React 19` `TypeScript` `Vite` `TanStack Router` `Tailwind CSS` `React Hook Form` `Zod`
 
@@ -78,7 +78,7 @@ Landing page responsiva para pet shop, desenvolvida com Next.js para otimizaçã
 
 ---
 
-### 🎨 [Aura Design — Landing Page](https://alanborgesdev.github.io/aura-design/)
+### 🎨 Aura Design | Landing Page
 Landing page orientada a conversão, com hierarquia visual, copy focada em produto e desenvolvimento mobile-first alinhado a um design system.
 
 **Stack:** `HTML` `CSS` `JavaScript` `UI Design`
