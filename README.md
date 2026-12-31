@@ -11,9 +11,7 @@ Construindo interfaces e APIs com **React**, **TypeScript** e **Node.js**
 
 ## 👨‍💻 Sobre
 
-Desenvolvedor Full Stack com foco em transformar problemas reais em soluções completas, do front-end ao back-end. No front-end, trabalho com React, TypeScript e Tailwind CSS; no back-end, com Node.js, Express, PostgreSQL e Prisma, aplicando boas práticas de código limpo e componentização.
-
-Antes de migrar para tecnologia, construí uma trajetória de anos resolvendo problemas em outros contextos: gestão de demandas, suporte a usuários e diagnóstico técnico. Hoje aplico essa mesma disciplina e atenção a detalhes no desenvolvimento de software.
+Desenvolvedor Full Stack com foco em transformar problemas reais em soluções completas, do front-end ao back-end. No front-end, trabalho com React, TypeScript e Tailwind CSS; no back-end, com Node.js, Fastify, Express, PostgreSQL e Prisma, aplicando boas práticas de código limpo e componentização.
 
 ---
 
@@ -30,6 +28,7 @@ Antes de migrar para tecnologia, construí uma trajetória de anos resolvendo pr
 
 ### Back-end e dados
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat&logo=fastify&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
@@ -50,6 +49,15 @@ Antes de migrar para tecnologia, construí uma trajetória de anos resolvendo pr
 
 ## 💼 Projetos em Destaque
 
+
+### 🎼 ScoreFlow | Plataforma de partituras em PDF
+Aplicação full stack para encontrar e abrir partituras por música e instrumento, com busca e filtros, upload de PDF, área de administrador com login e o Maestro, um assistente de busca com IA. Tem testes automatizados, integração contínua e está publicada.
+
+**Stack:** `React` `TypeScript` `Tailwind CSS` `Node.js` `Fastify` `Prisma` `PostgreSQL` `LangChain` `Gemini` `Vitest`
+
+🔗 [Ver demo](https://scoreflow-frontend-one.vercel.app) • [Front-end](https://github.com/alanborgesdev/scoreflow-frontend) • [Back-end](https://github.com/alanborgesdev/scoreflow-backend)
+
+---
 
 ### 🍿 MovieFlix API | API REST de catálogo de filmes
 API RESTful de catálogo de filmes com cadastro, listagem, atualização, remoção e filtro por gênero, construída com Node.js, Express e TypeScript. Persistência em PostgreSQL via Prisma ORM, ambiente containerizado com Docker Compose e endpoints documentados com Swagger.
@@ -75,15 +83,6 @@ Landing page responsiva para pet shop, desenvolvida com Next.js para otimizaçã
 **Stack:** `Next.js` `React` `Tailwind CSS`
 
 🔗 [Ver demo](https://alanborgesdev-petdev.vercel.app) • [Repositório](https://github.com/alanborgesdev/petdev-landing-nextjs)
-
----
-
-### 🎨 Aura Design | Landing Page
-Landing page orientada a conversão, com hierarquia visual, copy focada em produto e desenvolvimento mobile-first alinhado a um design system.
-
-**Stack:** `HTML` `CSS` `JavaScript` `UI Design`
-
-🔗 [Ver demo](https://alanborgesdev.github.io/aura-design/) • [Repositório](https://github.com/alanborgesdev/aura-design)
 
 ---
 
